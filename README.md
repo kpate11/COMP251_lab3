@@ -98,7 +98,7 @@ Create a file called **lab3.sql** and add the following queries into the file.  
 15.  Write the SQL command that lists all of the instances of a policy where the client ID is equal to #2
 <img src="https://instructorc.github.io/site/slides/database/images/lab3/15.PNG" width="450" alt="output query 15"/>
 
-![Q15 Answer](https://github.com/kpate11/COMP251_lab3/blob/main/Q15.png)
+![Q15 Answer](https://github.com/kpate11/COMP251_lab3/blob/main/Q15%2C2.png)
 
 ### Extra Credit (2 Points)
 List all clients along with their respective policies.<br>
