@@ -115,7 +115,7 @@ For this lab, you will submit 2 items to the repository that has been assigned t
    2. Koonal: See images below each output image provided. 
 
 2. The **lab3.sql** file.  The lab3.sql file should be uploaded to your repository
-   1. [Link to my lab3.sql file] (https://github.com/kpate11/COMP251_lab3/blob/main/lab3.sql)
+   1. [Link to my lab3.sql file](https://github.com/kpate11/COMP251_lab3/blob/main/lab3.sql)
 
 Once you have completed both of the items above, you will need to submit the link to your repository for lab3 prior to the due date and time listed.  Make sure you receive an email confirmation notifying you that the assignment has been submitted.
 
